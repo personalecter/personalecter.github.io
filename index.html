@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PERSONA SERVICE LTDA - Seu Futuro Financeiro Começa Aqui</title>
+    <!-- Подключение Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Установка шрифта Inter для современного вида -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Настройка конфигурации Tailwind */
+        :root {
+            --color-primary: #7b68ee; /* Accent Purple/Blue */
+            --color-dark: #1a1a2e; /* Dark background */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+            background-color: #f0f4f8; /* Light background for overall page */
+        }
+        /* Стиль для секции Hero с изображением main1.jpg */
+        .hero-bg {
+            background-image: url('main1.jpg');
+            background-position: center;
+            background-size: cover;
+            position: relative;
+        }
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.6); /* Dark overlay */
+            z-index: 0;
+        }
+        /* Убедитесь, что контент поверх оверлея */
+        .hero-content-wrapper {
+            position: relative;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-extrabold text-[var(--color-dark)]">PERSONA SERVICE LTDA</div>
+            
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex space-x-8 font-medium">
+                <a href="#inicio" class="text-gray-600 hover:text-[var(--color-primary)] transition duration-200">Início</a>
+                <a href="#sobre-nos" class="text-gray-600 hover:text-[var(--color-primary)] transition duration-200">Sobre Nós</a>
+                <a href="#nossos-servicos" class="text-gray-600 hover:text-[var(--color-primary)] transition duration-200">Nossos Serviços</a>
+                <a href="#por-que-nos-escolher" class="text-gray-600 hover:text-[var(--color-primary)] transition duration-200">Por Que Nos Escolher</a>
+                <a href="#nossa-abordagem" class="text-gray-600 hover:text-[var(--color-primary)] transition duration-200">Nossa Abordagem</a>
+                <button id="openContactForm" class="text-gray-600 hover:text-[var(--color-primary)] transition duration-200">Contato</button>
+            </nav>
+
+            <!-- Mobile Menu Button (Hamburger) -->
+            <button id="mobile-menu-btn" class="md:hidden text-2xl text-[var(--color-dark)] focus:outline-none">
+                &#9776;
+            </button>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <nav id="mobile-menu" class="hidden md:hidden absolute w-full bg-white shadow-xl z-40">
+            <div class="flex flex-col space-y-3 p-4 font-medium">
+                <a href="#inicio" class="py-2 text-gray-600 hover:bg-gray-100 px-3 rounded-md">Início</a>
+                <a href="#sobre-nos" class="py-2 text-gray-600 hover:bg-gray-100 px-3 rounded-md">Sobre Nós</a>
+                <a href="#nossos-servicos" class="py-2 text-gray-600 hover:bg-gray-100 px-3 rounded-md">Nossos Serviços</a>
+                <a href="#por-que-nos-escolher" class="py-2 text-gray-600 hover:bg-gray-100 px-3 rounded-md">Por Que Nos Escolher</a>
+                <a href="#nossa-abordagem" class="py-2 text-gray-600 hover:bg-gray-100 px-3 rounded-md">Nossa Abordagem</a>
+                <button id="openContactFormMobile" class="py-2 text-left text-gray-600 hover:bg-gray-100 px-3 rounded-md">Contato</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="pt-6">
+        
+        <!-- Hero Section -->
+        <section id="inicio" class="container mx-auto px-4 py-20 md:py-32 hero-bg rounded-xl shadow-xl overflow-hidden mb-12 h-[70vh] flex items-center justify-center">
+            <div class="hero-overlay"></div>
+            <div class="hero-content-wrapper text-center max-w-4xl">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-white mb-4 leading-tight">Desbloqueando Novas Oportunidades Financeiras</h1>
+                <p class="text-lg md:text-xl text-gray-200 mb-8 font-light">Navegue com confiança no mercado de capitais com a expertise e inovação da PERSONA SERVICE LTDA.</p>
+                <button id="learnMoreBtn" class="bg-[var(--color-primary)] hover:bg-[#6a5acd] text-white font-bold py-3 px-8 rounded-lg shadow-lg transition duration-300 transform hover:scale-105">Saiba Mais</button>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="sobre-nos" class="container mx-auto px-4 py-16 bg-white rounded-xl shadow-lg mb-12">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-[var(--color-dark)] mb-4">Quem Somos Nós?</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">Na PERSONA SERVICE LTDA, transformamos complexidade em clareza, oferecendo soluções financeiras inteligentes e personalizadas.</p>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row items-center gap-10">
+                <div class="lg:w-1/2 text-lg space-y-4">
+                    <p>A PERSONA SERVICE LTDA é uma empresa líder no setor de intermediação de contratos de valores mobiliários e commodities, além de outras atividades relacionadas a investimentos financeiros.</p>
+                    <p>Nascemos com a missão de empoderar nossos clientes, sejam investidores individuais ou instituições, fornecendo acesso estratégico e seguro aos mercados globais. Nossa equipe é composta por especialistas apaixonados e dedicados a entregar resultados superiores.</p>
+                    <p>Combinamos profundo conhecimento de mercado com tecnologia de ponta para oferecer um serviço ágil, transparente e alinhado aos objetivos de cada cliente.</p>
+                    <p>Nosso compromisso vai além das transações; estamos focados em ser seu parceiro estratégico para o crescimento e a proteção do seu capital.</p>
+                </div>
+                <div class="lg:w-1/2 flex justify-center">
+                    <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0NTIyOTF8MHwxfHNlYXJjaHwzfHxmYW5hbmNpYWwlMjB0ZWFtfGVufDB8fHx8MTcxNzY4NjgwOXww&ixlib=rb-4.0.3&q=80&w=1080" alt="Equipe Financeira Trabalhando" class="rounded-xl shadow-2xl max-w-full h-auto">
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section (Dark Background) -->
+        <section id="nossos-servicos" class="py-16 bg-[var(--color-dark)] text-white rounded-xl shadow-lg mb-12">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Nossos Serviços Exclusivos</h2>
+                    <p class="text-gray-300 max-w-3xl mx-auto">Oferecemos um portfólio completo de serviços para atender às suas necessidades de investimento e intermediação.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Service 1 -->
+                    <div class="bg-white p-8 rounded-xl shadow-2xl transition transform hover:scale-[1.02] duration-300 text-gray-800">
+                        <h3 class="text-xl font-bold text-[var(--color-primary)] mb-3">Intermediação de Valores Mobiliários</h3>
+                        <p class="text-gray-600 mb-4">Facilitamos suas operações no mercado de ações, títulos e derivativos com acesso direto e informações privilegiadas.</p>
+                        <p class="text-gray-600">Nossa plataforma robusta garante liquidez e execução rápida para todas as suas ordens. Conte com o suporte de nossos especialistas para otimizar suas estratégias de compra e venda.</p>
+                    </div>
+                    
+                    <!-- Service 2 -->
+                    <div class="bg-white p-8 rounded-xl shadow-2xl transition transform hover:scale-[1.02] duration-300 text-gray-800">
+                        <h3 class="text-xl font-bold text-[var(--color-primary)] mb-3">Corretagem de Contratos de Commodities</h3>
+                        <p class="text-gray-600 mb-4">Conectamos você aos mercados de commodities agrícolas, metálicas e energéticas, essenciais para diversificação.</p>
+                        <p class="text-gray-600">Análises aprofundadas e consultoria especializada para identificar as melhores oportunidades de negociação. Gerencie seus riscos e maximize seus retornos.</p>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="bg-white p-8 rounded-xl shadow-2xl transition transform hover:scale-[1.02] duration-300 text-gray-800">
+                        <h3 class="text-xl font-bold text-[var(--color-primary)] mb-3">Gestão de Investimentos Personalizada</h3>
+                        <p class="text-gray-600 mb-4">Criamos estratégias de investimento sob medida, alinhadas ao seu perfil de risco e objetivos financeiros.</p>
+                        <p class="text-gray-600">Desde a alocação de ativos até o rebalanceamento de portfólio, cuidamos de cada detalhe com uma abordagem realmente personalizada.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section id="por-que-nos-escolher" class="container mx-auto px-4 py-16 bg-white rounded-xl shadow-lg mb-12">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-[var(--color-dark)] mb-4">Por Que Nos Escolher?</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">Sua confiança é nosso maior ativo. Veja o que nos diferencia no mercado financeiro.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Advantage 1 -->
+                <div class="p-6 bg-gray-50 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <h3 class="text-xl font-semibold text-[var(--color-dark)] mb-2">Expertise Comprovada</h3>
+                    <p class="text-gray-600">Nossa equipe é formada por profissionais com anos de experiência e um profundo entendimento dos mercados financeiros globais.</p>
+                </div>
+                <!-- Advantage 2 -->
+                <div class="p-6 bg-gray-50 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <h3 class="text-xl font-semibold text-[var(--color-dark)] mb-2">Tecnologia de Ponta</h3>
+                    <p class="text-gray-600">Investimos em plataformas e ferramentas tecnológicas avançadas para oferecer uma experiência de negociação fluida e segura.</p>
+                </div>
+                <!-- Advantage 3 -->
+                <div class="p-6 bg-gray-50 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <h3 class="text-xl font-semibold text-[var(--color-dark)] mb-2">Abordagem Personalizada</h3>
+                    <p class="text-gray-600">Desenvolvemos soluções financeiras sob medida, adaptadas às suas metas, perfil de risco e necessidades específicas.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Process Section -->
+        <section id="nossa-abordagem" class="container mx-auto px-4 py-16 bg-white rounded-xl shadow-lg mb-12">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-[var(--color-dark)] mb-4">Nossa Abordagem (Processo)</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">Transformamos seus objetivos financeiros em realidade através de um processo claro e eficiente.</p>
+            </div>
+
+            <div class="relative flex flex-col md:flex-row justify-center items-stretch gap-8">
+                <!-- Line connecting steps (for md+) -->
+                <div class="hidden md:block absolute top-1/4 left-1/2 transform -translate-x-1/2 h-0.5 w-3/4 bg-gray-300 z-0"></div>
+
+                <!-- Step 1 -->
+                <div class="relative flex-1 min-w-[280px] p-6 bg-gray-50 rounded-xl shadow-lg text-center z-10 hover:bg-gray-100 transition duration-300">
+                    <div class="w-12 h-12 flex items-center justify-center bg-[var(--color-primary)] text-white text-xl font-bold rounded-full mx-auto -mt-12 mb-4 shadow-xl">1</div>
+                    <h3 class="text-xl font-bold text-[var(--color-primary)] mb-2">Análise e Planejamento</h3>
+                    <p class="text-gray-600">Compreendemos seus objetivos e perfil de risco para desenhar a estratégia de investimento ideal.</p>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="relative flex-1 min-w-[280px] p-6 bg-gray-50 rounded-xl shadow-lg text-center z-10 hover:bg-gray-100 transition duration-300">
+                    <div class="w-12 h-12 flex items-center justify-center bg-[var(--color-primary)] text-white text-xl font-bold rounded-full mx-auto -mt-12 mb-4 shadow-xl">2</div>
+                    <h3 class="text-xl font-bold text-[var(--color-primary)] mb-2">Execução Estratégica</h3>
+                    <p class="text-gray-600">Implementamos a estratégia com precisão, utilizando as melhores ferramentas e acessos ao mercado.</p>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="relative flex-1 min-w-[280px] p-6 bg-gray-50 rounded-xl shadow-lg text-center z-10 hover:bg-gray-100 transition duration-300">
+                    <div class="w-12 h-12 flex items-center justify-center bg-[var(--color-primary)] text-white text-xl font-bold rounded-full mx-auto -mt-12 mb-4 shadow-xl">3</div>
+                    <h3 class="text-xl font-bold text-[var(--color-primary)] mb-2">Monitoramento e Otimização</h3>
+                    <p class="text-gray-600">Acompanhamos constantemente seus investimentos, ajustando e otimizando para os melhores resultados.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[var(--color-dark)] text-white py-10 rounded-t-xl">
+        <div class="container mx-auto px-4 text-center">
+            <p class="mb-2">&copy; 2024 PERSONA SERVICE LTDA. Todos os direitos reservados.</p>
+            <p class="mb-2 text-gray-400">Rua Conego Luiz Catelli, 203, 09860-140, São Bernardo do Campo, São Paulo</p>
+            <p>Email: <a href="mailto:info@personaservice.pro" class="text-[var(--color-primary)] hover:underline">info@personaservice.pro</a></p>
+        </div>
+    </footer>
+
+    <!-- Contact Form Overlay (Modal) -->
+    <div id="contactOverlay" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-[10000] opacity-0 invisible transition-opacity duration-300">
+        <div class="bg-white p-8 rounded-xl shadow-2xl w-11/12 max-w-lg relative transform scale-95 transition-transform duration-300" id="contactModalContent">
+            <button id="closeContactForm" class="absolute top-4 right-4 text-gray-500 hover:text-gray-800 text-3xl">&times;</button>
+            <h3 class="text-2xl font-bold text-[var(--color-dark)] mb-4">Fale Conosco</h3>
+            <p class="text-gray-600 mb-6">Estamos prontos para ouvir suas necessidades e responder a todas as suas perguntas. Envie-nos uma mensagem!</p>
+            <form id="contactForm" class="space-y-4">
+                <div>
+                    <label for="name" class="block text-left text-sm font-medium text-gray-700 mb-1">Seu Nome Completo:</label>
+                    <input type="text" id="name" name="name" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-[var(--color-primary)] focus:border-[var(--color-primary)]">
+                </div>
+                <div>
+                    <label for="email" class="block text-left text-sm font-medium text-gray-700 mb-1">Seu Melhor E-mail:</label>
+                    <input type="email" id="email" name="email" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-[var(--color-primary)] focus:border-[var(--color-primary)]">
+                </div>
+                <div>
+                    <label for="subject" class="block text-left text-sm font-medium text-gray-700 mb-1">Assunto da Mensagem:</label>
+                    <input type="text" id="subject" name="subject" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-[var(--color-primary)] focus:border-[var(--color-primary)]">
+                </div>
+                <div>
+                    <label for="message" class="block text-left text-sm font-medium text-gray-700 mb-1">Sua Mensagem:</label>
+                    <textarea id="message" name="message" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-[var(--color-primary)] focus:border-[var(--color-primary)] min-h-[120px] resize-y"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-[var(--color-primary)] hover:bg-[#6a5acd] text-white font-bold py-3 rounded-lg shadow-md transition duration-300">Enviar Mensagem</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Success Message Overlay (Modal) -->
+    <div id="successOverlay" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-[10000] opacity-0 invisible transition-opacity duration-300">
+        <div class="bg-white p-8 rounded-xl shadow-2xl w-11/12 max-w-sm relative text-center transform scale-95 transition-transform duration-300" id="successModalContent">
+            <button id="closeSuccessForm" class="absolute top-4 right-4 text-gray-500 hover:text-gray-800 text-3xl">&times;</button>
+            <div class="text-5xl text-green-600 mb-4">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+            </div>
+            <h3 class="text-2xl font-bold text-[var(--color-dark)] mb-3">Mensagem Enviada com Sucesso!</h3>
+            <p class="text-gray-600 mb-6">Agradecemos o seu contato. Retornaremos o mais breve possível.</p>
+            <button id="closeSuccessBtn" class="bg-[var(--color-primary)] hover:bg-[#6a5acd] text-white font-bold py-2 px-6 rounded-lg shadow-md transition duration-300">Fechar</button>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const navLinks = mobileMenu.querySelectorAll('a');
+            const contactOverlay = document.getElementById('contactOverlay');
+            const openContactFormBtn = document.getElementById('openContactForm');
+            const openContactFormMobileBtn = document.getElementById('openContactFormMobile');
+            const closeContactFormBtn = document.getElementById('closeContactForm');
+            const contactForm = document.getElementById('contactForm');
+            const successOverlay = document.getElementById('successOverlay');
+            const closeSuccessFormBtn = document.getElementById('closeSuccessForm');
+            const closeSuccessBtn = document.getElementById('closeSuccessBtn');
+            const learnMoreBtn = document.getElementById('learnMoreBtn');
+
+            // Toggle Mobile Menu
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Smooth Scroll for Desktop & Mobile
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    document.querySelector(targetId).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                    // Hide mobile menu after click
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // "Saiba Mais" Button click
+            learnMoreBtn.addEventListener('click', function() {
+                document.querySelector('#sobre-nos').scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+
+            // Open Contact Form Modal
+            const openModal = () => {
+                contactOverlay.classList.remove('invisible', 'opacity-0');
+                contactOverlay.classList.add('visible', 'opacity-100');
+                document.getElementById('contactModalContent').classList.remove('scale-95');
+                document.getElementById('contactModalContent').classList.add('scale-100');
+                mobileMenu.classList.add('hidden'); // Hide mobile menu if open
+            };
+            openContactFormBtn.addEventListener('click', (e) => { e.preventDefault(); openModal(); });
+            openContactFormMobileBtn.addEventListener('click', (e) => { e.preventDefault(); openModal(); });
+
+            // Close Contact Form Modal
+            const closeContactModal = () => {
+                contactOverlay.classList.remove('visible', 'opacity-100');
+                contactOverlay.classList.add('invisible', 'opacity-0');
+                document.getElementById('contactModalContent').classList.remove('scale-100');
+                document.getElementById('contactModalContent').classList.add('scale-95');
+            };
+            closeContactFormBtn.addEventListener('click', closeContactModal);
+            contactOverlay.addEventListener('click', (e) => {
+                if (e.target === contactOverlay) {
+                    closeContactModal();
+                }
+            });
+
+            // Show Success Modal
+            const showSuccessModal = () => {
+                successOverlay.classList.remove('invisible', 'opacity-0');
+                successOverlay.classList.add('visible', 'opacity-100');
+                document.getElementById('successModalContent').classList.remove('scale-95');
+                document.getElementById('successModalContent').classList.add('scale-100');
+            };
+
+            // Close Success Modal
+            const closeSuccessModal = () => {
+                successOverlay.classList.remove('visible', 'opacity-100');
+                successOverlay.classList.add('invisible', 'opacity-0');
+                document.getElementById('successModalContent').classList.remove('scale-100');
+                document.getElementById('successModalContent').classList.add('scale-95');
+            };
+            closeSuccessFormBtn.addEventListener('click', closeSuccessModal);
+            closeSuccessBtn.addEventListener('click', closeSuccessModal);
+            successOverlay.addEventListener('click', (e) => {
+                if (e.target === successOverlay) {
+                    closeSuccessModal();
+                }
+            });
+
+
+            // Handle form submission (Simulated)
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                closeContactModal(); // Close the form
+                showSuccessModal(); // Show success message
+                contactForm.reset(); // Clear the form fields
+            });
+        });
+    </script>
+</body>
+</html>
